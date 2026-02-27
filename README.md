@@ -82,3 +82,4 @@ A curated list of awesome Bitcoin resources, tools, and information. For a compr
 - [Consensus](https://www.coindesk.com/events/consensus-2024) - Major blockchain and cryptocurrency conference by CoinDesk.
 
 For more comprehensive lists and resources, visit [Crypto Best List](https://cryptobestlist.com).
+- [BitcoinCompanies](https://bitcoincompanies.co/) - Corporate Bitcoin treasury map and leaderboard (claimed vs verified).
